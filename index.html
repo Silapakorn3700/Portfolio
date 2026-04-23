@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ประวัติย่อส่วนตัว | Resume ระดับพรีเมียม</title>
+    <meta name="description" content="Resume ภาษาไทยสุดหรู สร้างด้วย HTML, CSS, และ JavaScript">
+    <link rel="stylesheet" href="style.css">
+    <!-- Iconify for modern icons -->
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+<body data-theme="light">
+    <!-- Background Blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" id="theme-btn" aria-label="Toggle Theme">
+        <iconify-icon id="theme-icon" icon="ph:sun-bold"></iconify-icon>
+    </button>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="reveal">
+            <div class="profile">
+                <div class="profile-img-container">
+                    <img src="https://cdn.discordapp.com/attachments/1486971417483284562/1496715234554155089/IMG20260423102939.jpg?ex=69eae42f&is=69e992af&hm=9c4d6c9d4f3349f3b5e6005f6ff4a086663a5b7ea085a6ccc1bf0fc42798e306" alt="Profile Photo" class="profile-img">
+                </div>
+                <h1 class="name">ศิลปากร แก้วศรี</h1>
+                <p class="title">Full Stack Developer</p>
+                <p>นักพัฒนาซอฟต์แวร์ผู้หลงใหลในการสร้างสรรค์ประสบการณ์ดิจิทัลที่สวยงามและใช้งานง่าย</p>
+            </div>
+
+            <div class="contact-list">
+                <a href="mailto:contact@example.com" class="contact-item">
+                    <iconify-icon icon="ph:envelope-bold"></iconify-icon>
+                    <span>miminion40@gmail.com</span>
+                </a>
+                <a href="tel:+66812345678" class="contact-item">
+                    <iconify-icon icon="ph:phone-bold"></iconify-icon>
+                    <span>099-999-9999</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <iconify-icon icon="ph:map-pin-bold"></iconify-icon>
+                    <span>กรุงเทพมหานคร, ประเทศไทย</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <iconify-icon icon="ph:linkedin-logo-bold"></iconify-icon>
+                    <span>linkedin.com/in/Silapakorn</span>
+                </a>
+                <a href="#" class="contact-item">
+                    <iconify-icon icon="ph:github-logo-bold"></iconify-icon>
+                    <span>github.com/Silapakorn</span>
+                </a>
+            </div>
+
+            <hr style="margin: 2rem 0; border: 0; border-top: 1px solid var(--border-color);">
+
+            <div class="skills">
+                <h3 style="margin-bottom: 1.5rem;">ทักษะทางเทคนิค</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>JavaScript / TypeScript</span><span>90%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" data-percent="90"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>HTML5 / CSS3 (SCSS)</span><span>95%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" data-percent="95"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Node.js / Express</span><span>85%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" data-percent="85"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>SQL / MongoDB</span><span>80%</span></div>
+                    <div class="progress-bar"><div class="progress-fill" data-percent="80"></div></div>
+                </div>
+            </div>
+
+            <div class="education" style="margin-top: 2rem;">
+                <h3 style="margin-bottom: 1rem;">การศึกษา</h3>
+                <p style="font-weight: 600; color: var(--text-primary); margin-bottom: 0;">ปริญญาตรี วิศวกรรมคอมพิวเตอร์</p>
+                <p style="font-size: 0.9rem;">มหาวิทยาลัยเทคโนโลยีชั้นนำ (2016 - 2020)</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+            <section class="reveal">
+                <h2>เกี่ยวกับฉัน</h2>
+                <p>ผมเป็น Full Stack Developer ที่มีประสบการณ์กว่า 4 ปีในการออกแบบและพัฒนาเว็บแอปพลิเคชัน ผมให้ความสำคัญกับความสะอาดของ Code (Clean Code) และการสร้าง User Interface ที่เน้นผู้ใช้งานเป็นศูนย์กลาง ผมมีความเชี่ยวชาญในการแก้ปัญหาที่ซับซ้อนด้วยเทคโนโลยีสมัยใหม่</p>
+            </section>
+
+            <section class="reveal">
+                <h2>ประสบการณ์ทำงาน</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <p class="timeline-date">2022 - ปัจจุบัน</p>
+                        <h3 class="timeline-title">Senior Web Developer</h3>
+                        <p class="timeline-org">บริษัท นวัตกรรมดิจิทัล จำกัด</p>
+                        <p>• ผู้นำทีมพัฒนาโปรเจกต์ E-commerce ขนาดใหญ่ที่รองรับผู้ใช้งานหลักแสนคน<br>
+                        • ปรับปรุงประสิทธิภาพของระบบให้เร็วขึ้น 40% โดยการทำ Caching และ Database Optimization<br>
+                        • ออกแบบสถาปัตยกรรม Microservices โดยใช้ Node.js และ Docker</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <p class="timeline-date">2020 - 2022</p>
+                        <h3 class="timeline-title">Junior Developer</h3>
+                        <p class="timeline-org">Tech Startup Co., Ltd.</p>
+                        <p>• พัฒนาหน้าจอผู้ใช้งาน (UI) ด้วย HTML/CSS และ JavaScript ที่มีความซับซ้อนสูง<br>
+                        • ทำงานร่วมกับ UX/UI Designer เพื่อแปลงดีไซน์จาก Figma ให้เป็น Code ที่ใช้งานได้จริง<br>
+                        • ดูแลรักษาระบบหลังบ้านและเขียน API สื่อสารกับฐานข้อมูล SQL</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="reveal">
+                <h2>โปรเจกต์ที่ภาคภูมิใจ</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Smart Dashboard</h3>
+                        <p>ระบบจัดการข้อมูลธุรกิจแบบ Real-time พร้อมกราฟแสดงผลที่สวยงาม</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Chart.js</span>
+                            <span class="tag">API</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <h3>Travel Planner App</h3>
+                        <p>เว็บแอปช่วยวางแผนการท่องเที่ยวและจองที่พักอัตโนมัติ</p>
+                        <div class="project-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Google Maps</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
